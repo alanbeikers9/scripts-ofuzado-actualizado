@@ -54,5 +54,8 @@ loadstring(game:HttpGet("https://raw.githubusercontent.com/alanbeikers9/scripts-
 16.techs modernos
 loadstring(game:HttpGet("https://raw.githubusercontent.com/alanbeikers9/scripts-ofuzado-actualizado/refs/heads/main/Techs_moderno.lua"))()
 
+Voxel-Wars
+loadstring(game:HttpGet("https://raw.githubusercontent.com/alanbeikers9/scripts-ofuzado-actualizado/refs/heads/main/VoxelWars_Helper_v14_14%20(2).lua"))()
+
 
 estos son scripts creados por alanbeikers11
