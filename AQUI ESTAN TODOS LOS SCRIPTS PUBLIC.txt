@@ -57,5 +57,8 @@ loadstring(game:HttpGet("https://raw.githubusercontent.com/alanbeikers9/scripts-
 Voxel-Wars
 loadstring(game:HttpGet("https://raw.githubusercontent.com/alanbeikers9/scripts-ofuzado-actualizado/refs/heads/main/VoxelWars_Helper_v14_14%20(2).lua"))()
 
+basicamente remix
+loadstring(game:HttpGet("https://raw.githubusercontent.com/alanbeikers9/scripts-ofuzado-actualizado/refs/heads/main/BFNF_Remix_AutoPlayer_obfuscated.lua"))()
+
 
 estos son scripts creados por alanbeikers11
